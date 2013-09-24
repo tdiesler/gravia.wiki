@@ -1,4 +1,4 @@
-Modavi is a Modular Build System and Abstraction Layer that unifies a set of core concepts across various modular environments. It provides guarantees for modular consistency at build/runtime. 
+Gravia is a Modular Build System and Abstraction Layer that unifies a set of core concepts across various modular environments. It provides guarantees for modular consistency at build/runtime. 
 
 ### Goals
 
@@ -26,7 +26,7 @@ Integration can be broken down into these areas
 
 ### Design
 
-![modavi design](./wiki/images/modavi_design_001.png)
+![gravia design](./wiki/images/modavi_design_001.png)
 
 At build time every artefact goes through a tooling layer that provides capability/requirement metadata. The build artefact together with its metadata are loaded as a Resource into the Repository. The Repository also holds abstract (feature) Resources which reference actual binary Resources. At the end of this phase, everything that can possibly be provisioned to the Container is known to the Repository. 
 
