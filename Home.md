@@ -26,7 +26,7 @@ Integration can be broken down into these areas
 
 ### Design
 
-![gravia design](./wiki/images/modavi_design_001.png)
+![gravia design](./wiki/images/gravia_design_001.png)
 
 At build time every artefact goes through a tooling layer that provides capability/requirement metadata. The build artefact together with its metadata are loaded as a Resource into the Repository. The Repository also holds abstract (feature) Resources which reference actual binary Resources. At the end of this phase, everything that can possibly be provisioned to the Container is known to the Repository. 
 
