@@ -2,11 +2,11 @@ This section explores general issues with code integration in a modular java env
 
 In the beginning there is always code that uses some package imports.
 
-![package imports](./images/modavi_background_001.png)
+![package imports](./images/gravia_classloading_001.png)
 
 At runtime foo needs to get wired to other modules that provide the needed packages.
 
-![module wiring](./images/modavi_background_002.png)
+![module wiring](./images/gravia_classloading_002.png)
 
 This seemingly obvious procedure comes with a number of difficulties in practise. 
 
