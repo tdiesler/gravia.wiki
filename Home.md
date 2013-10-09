@@ -1,4 +1,4 @@
-Gravia is the Fuse Portable Runtime. Traditionally tied to OSGi, we are now working towards making the Fuse Integration Platform available on a set of target containers.
+Gravia is the Fuse Portable Runtime. Traditionally tied to OSGi, Gravia is designed to make the Fuse Integration Platform available on a set of supported target containers. 
 
 ### Supported Target Containers
 
