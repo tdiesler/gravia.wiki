@@ -30,7 +30,19 @@ The Embedded Runtime is used with target containers that do not natively support
 
 #### Embedded Runtime
 
-|![gravia-embedded-runtime](./wiki/images/gravia-embedded-runtime.png)| * bla |
+<table>
+<tr><td>
+![gravia-embedded-runtime](./wiki/images/gravia-embedded-runtime.png)
+</td>
+<td>
+bla
+</td>
+</tr>
+</table>
+
+The Gravia Runtime supports a Modules and Services API that should look familiar to those who know OSGi. It is however no replacement of an OSGi Framework, instead it provides a subset of OSGi functionality in its own API.
+
+Using the Gravia API allows projects to take advantage of the successful Dynamic Services API including Declarative Services and Configuration Admin without the OSGi modularity layer. Hence it provides a gradual migration path towards a full features OSGi 
 
 #### OSGi Runtime
 
