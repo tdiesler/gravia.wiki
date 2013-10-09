@@ -23,7 +23,7 @@ The set of supported target containers includes but is not limited to
 
 The Gravia Runtime comes in two flavours
 
-* [Embedded Runtime](Runtime-Design)
-* [OSGi Runtime](Runtime-Design)
+* [Embedded Runtime](./wiki/Runtime-Design)
+* [OSGi Runtime](./wiki/Runtime-Design)
 
 The Embedded Runtime is used with target containers that do not natively support OSGi (e.g. Tomcat, Wildfly). The OSGi Runtime is used on OSGi containers (e.g. Apache Felix, Equinox)
