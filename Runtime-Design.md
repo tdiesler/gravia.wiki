@@ -8,7 +8,7 @@ The Embedded Runtime is used with target containers that do not natively support
 Embedded Runtime
 ----------------
 
-![gravia-embedded-runtime](./wiki/images/gravia-embedded-runtime.png)
+![gravia-embedded-runtime](./images/gravia-embedded-runtime.png)
 
 The Gravia Runtime supports a Modules and Services API that should look familiar to those who know OSGi. It is however no replacement of an OSGi Framework, instead it provides a subset of OSGi functionality in its own portable API.
 
@@ -23,6 +23,6 @@ Application code would use the Gravia Runtime API only and hence be portable acr
 OSGi Runtime
 ------------
 
-![gravia-osgi-runtime](./wiki/images/gravia-osgi-runtime.png)
+![gravia-osgi-runtime](./images/gravia-osgi-runtime.png)
 
 When running in an OSGi environment, Gravia provides a simple bridging API that maps Gravia Modules to OSGi Bundles and Gravia Services to OSGi Services. It is therefore possible to gradually migrate application code away from OSGi, but keep running in an OSGi Framework. When migration is complete, the application would automatically work in non-OSGi environments too. Gravia maintains the API semantics across target environments.
