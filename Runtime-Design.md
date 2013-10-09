@@ -10,7 +10,7 @@ Embedded Runtime
 
 ![gravia-embedded-runtime](./images/gravia-embedded-runtime.png)
 
-The Gravia Runtime supports a [Modules and Services API](http://tdiesler.github.io/gravia/1.0/apidocs) that should look familiar to those who know [OSGi](http://www.osgi.org/javadoc/r5/core). It is however no replacement of an OSGi Framework, instead it provides a subset of OSGi functionality in its own portable API.
+The Gravia Runtime supports a [Modules and Services](http://tdiesler.github.io/gravia/1.0/apidocs) API that should look familiar to those who know OSGi [Bundles and Services](http://www.osgi.org/javadoc/r5/core). It is however no replacement of an OSGi Framework, instead it provides a subset of OSGi functionality in its own portable API.
 
 Using the Gravia API allows projects to take advantage of the successful Dynamic Services API from OSGi including Declarative Services and Configuration Admin without the OSGi modularity layer. 
 
