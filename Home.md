@@ -30,7 +30,7 @@ The Embedded Runtime is used with target containers that do not natively support
 
 #### Embedded Runtime
 
-![gravia-embedded-runtime](./wiki/images/gravia-embedded-runtime.png)
+|![gravia-embedded-runtime](./wiki/images/gravia-embedded-runtime.png)| * bla |
 
 #### OSGi Runtime
 
