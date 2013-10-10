@@ -39,3 +39,4 @@ Links
 * [Tomcat Integration and Usage](./wiki/Tomcat-Integration)
 * [OSGi Integration and Usage](./wiki/OSGi-Integration)
 * [WildFly Integration and Usage](./wiki/WildFly-Integration)
+* [FAQ](./wiki/Frequent-Questions)
