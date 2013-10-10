@@ -15,7 +15,7 @@ It contains a number of jars that get copied to the common lib folder.
 Preparing a WebApp
 ------------------
 
-Gravia works with already resolved modules in this case with the WebApp ClassLoader created by Tomcat. 
+Gravia works with already resolved modules. In this case with the WebApp ClassLoader created by Tomcat. 
 
 Before the WebApp becomes operational the target container (i.e. Tomcat) has to do the following
 
@@ -27,6 +27,8 @@ When a WebApp gets undeployed the target container has to do the following
 
 1. Stop the WebApp Module
 2. Uninstall the WebApp Module from the Runtime
+
+The Tomcat integration provides provides a [ServletContextListener](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/tomcat/ApplicationActivator.html) that does all of the above - add this to your WebApp.
 
 Writing Tests
 ------------- 
