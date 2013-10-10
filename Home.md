@@ -38,5 +38,5 @@ Links
 * [Tomcat Integration and Usage](./wiki/Tomcat-Integration)
 * [OSGi Integration and Usage](./wiki/OSGi-Integration)
 * [WildFly Integration and Usage](./wiki/WildFly-Integration)
-* (Class Loading & Modularity)
+* [[Class Loading & Modularity]]
 * [FAQ](./wiki/Frequent-Questions)
