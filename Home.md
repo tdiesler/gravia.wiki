@@ -35,7 +35,7 @@ Links
 -----
 
 * [Gravia API](http://tdiesler.github.io/gravia/1.0/apidocs)
-* [Runtime Design](Runtime-Design)
-* [Tomcat Integration and Usage](Tomcat-Integration)
-* [OSGi Integration and Usage](OSGi-Integration)
-* [WildFly Integration and Usage](WildFly-Integration)
+* [Runtime Design](./wiki/Runtime-Design)
+* [Tomcat Integration and Usage](./wiki/Tomcat-Integration)
+* [OSGi Integration and Usage](./wiki/OSGi-Integration)
+* [WildFly Integration and Usage](./wiki/WildFly-Integration)
