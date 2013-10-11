@@ -53,11 +53,36 @@ For this to work the manifest must define the Module's identity like this
 
 #### Activating the Module
 
-The Module headers may contain a `Module-Activator` entry that defines the FQN of the [ModuleActivator](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/ModuleActivator.html). In a manifest this can be defined like this
+The Module headers may contain a `Module-Activator` entry that defines the FQN of a [ModuleActivator](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/ModuleActivator.html). 
+
+In a manifest this can be defined like this
 
 > Module-Activator: org.acme.webapp.Activator
 
-It the ModuleActivator you can register/lookup services, work with DS defined components, etc.
+In the ModuleActivator you can register/lookup services, work with DS defined components, etc.
 
 Writing Tests
 ------------- 
+
+For the Tomcat integration we use the managed [Arquillian Tomcat Container](http://arquillian.org/blog/tags/tomcat) 
+
+A typical test case would look like this
+
+@RunWith(Arquillian.class)
+public class TomcatModuleLifecycleTestCase extends ModuleLifecycleTest {
+
+    @Deployment
+    public static WebArchive deployment() {
+        final WebArchive archive = ShrinkWrap.create(WebArchive.class, "simple.war");
+        archive.addClasses(HttpRequest.class, ApplicationActivator.class, SimpleServlet.class, ModuleLifecycleTest.class);
+        archive.setManifest(new Asset() {
+            @Override
+            public InputStream openStream() {
+                ManifestBuilder builder = new ManifestBuilder();
+                builder.addIdentityCapability(archive.getName(), "1.0.0");
+                return builder.openStream();
+            }
+        });
+        return archive;
+    }
+}
