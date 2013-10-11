@@ -15,7 +15,7 @@ It contains a number of jars that get copied to the common lib folder.
 Preparing a WebApp
 ------------------
 
-Gravia works with already resolved modules. In this case with the WebApp ClassLoader created by Tomcat. 
+Gravia works with already resolved Modules that have a valid ClassLoader. In this case with the WebApp ClassLoader created by Tomcat. 
 
 #### Installing/Starting a Module
 
