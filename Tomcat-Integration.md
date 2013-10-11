@@ -36,7 +36,7 @@ The Tomcat integration provides provides a [ServletContextListener](http://tdies
 
 #### Defining the Module
 
-Have a look at [[Module Definition]]
+Have a look at [[Defining a Module]]
 
 #### Activating the Module
 
