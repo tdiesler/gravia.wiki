@@ -51,6 +51,13 @@ For this to work the manifest must define the Module's identity like this
 
 > Gravia-Identity: org.acme.webapp;version=1.0.0
 
+#### Activating the Module
+
+The Module headers may contain a `Module-Activator` entry that defines the FQN of the [ModuleActivator](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/ModuleActivator.html). In a manifest this can be defined like this
+
+> Module-Activator: org.acme.webapp.Activator
+
+It the ModuleActivator you can register/lookup services, work with DS defined components, etc.
 
 Writing Tests
 ------------- 
