@@ -47,9 +47,11 @@ To define a Module through its Manifest and install it to the Runtime you can do
         ManifestHeadersProvider headers = new ManifestHeadersProvider(manifest);
         Module module = runtime.installModule(classLoader, resbuilder.getResource(), headers.getHeaders());
 
-For this to work the manifest must define the Module's identity like this
+For this to work the manifest must define the Module's identity
 
 > Gravia-Identity: org.acme.webapp;version=1.0.0
+
+The use of manifest is of course optional. The Resource associated with the Module could have been constructed in any other way.
 
 #### Activating the Module
 
@@ -58,5 +60,7 @@ The Module headers may contain a `Module-Activator` entry that defines the FQN o
 In a manifest this can be defined like this
 
 > Module-Activator: org.acme.webapp.Activator
+
+The use of manifest is of course optional. This header could have been given in a plain Dictionary.
 
 In the ModuleActivator you can register/lookup services, work with DS defined components, etc.
