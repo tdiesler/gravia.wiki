@@ -40,5 +40,5 @@ Have a look at [[Module Definition]]
 
 #### Activating the Module
 
-Have a look at [[Module Activation]]
+Have a look at [[Activating a Module]]
 
