@@ -68,21 +68,41 @@ For the Tomcat integration we use the managed [Arquillian Tomcat Container](http
 
 A typical test case would look like this
 
-@RunWith(Arquillian.class)
-public class TomcatModuleLifecycleTestCase extends ModuleLifecycleTest {
+    @RunWith(Arquillian.class)
+    public class TomcatModuleLifecycleTestCase {
+    
+        @Deployment
+        public static WebArchive deployment() {
+            final WebArchive archive = ShrinkWrap.create(WebArchive.class, "simple.war");
+            archive.addClasses(ApplicationActivator.class);
+            archive.setManifest(new Asset() {
+                @Override
+                public InputStream openStream() {
+                    ManifestBuilder builder = new ManifestBuilder();
+                    builder.addIdentityCapability(archive.getName(), "1.0.0");
+                    return builder.openStream();
+                }
+            });
+            return archive;
+        }
 
-    @Deployment
-    public static WebArchive deployment() {
-        final WebArchive archive = ShrinkWrap.create(WebArchive.class, "simple.war");
-        archive.addClasses(HttpRequest.class, ApplicationActivator.class, SimpleServlet.class, ModuleLifecycleTest.class);
-        archive.setManifest(new Asset() {
-            @Override
-            public InputStream openStream() {
-                ManifestBuilder builder = new ManifestBuilder();
-                builder.addIdentityCapability(archive.getName(), "1.0.0");
-                return builder.openStream();
-            }
-        });
-        return archive;
+        @Test
+        public void testModuleLifecycle() throws Exception {
+    
+            Module modA = RuntimeLocator.getRuntime().getModule(getClass().getClassLoader());
+            Assert.assertEquals(Module.State.ACTIVE, modA.getState());
+    
+            ModuleContext context = modA.getModuleContext();
+            ServiceRegistration<String> sreg = context.registerService(String.class, new String("Hello"), null);
+            Assert.assertNotNull("Null sreg", sreg);
+    
+            String service = context.getService(sreg.getReference());
+            Assert.assertEquals("Hello", service);
+    
+            modA.stop();
+            Assert.assertEquals(Module.State.RESOLVED, modA.getState());
+    
+            modA.uninstall();
+            Assert.assertEquals(Module.State.UNINSTALLED, modA.getState());
+        }
     }
-}
