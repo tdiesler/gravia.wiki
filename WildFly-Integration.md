@@ -35,30 +35,34 @@ You can start WildFly with the Gravia integration like this
 	...
 	10:24:54,736 INFO  [org.jboss.gravia.runtime] (MSC service thread 1-6) Installed: Module[org.apache.felix.scr:1.6.2]
 	10:24:54,740 INFO  [org.jboss.gravia.runtime] (MSC service thread 1-6) Installed: Module[org.apache.felix.configadmin:1.6.0]
-        ...
+	...
 	10:24:55,697 INFO  [org.jboss.as] (Controller Boot Thread) JBAS015874: WildFly 8.0.0.Beta1 "WildFly" started in 2803ms
 
 Preparing a Deployment
 ----------------------
 
-Gravia works with already resolved Modules that have a valid ClassLoader. In this case with the WebApp ClassLoader created by Tomcat. 
+Gravia works with already resolved Modules that have a valid ClassLoader. In this case with the ClassLoader provided by WildFly.
 
 #### Installing/Starting a Module
 
-Before the WebApp becomes operational the target container (i.e. Tomcat) has to do the following
+Before the Module becomes operational the WildFly has to do the following
 
 1. Create the global [Runtime](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Runtime.html) instance
-2. Install the WebApp as a [Module](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Module.html) in the Runtime
-3. Start the WebApp Module
+2. Install the deployment as a [Module](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Module.html) in the Runtime
+3. Start the Module
+
+This is done by intercepting the deployment and doing the necessary work in so called Deployment Unit Processors (DUP). It also means that any (JavaEE) deployment type supported by WildFly can also be a Gravia Module and hence use Gravia services. 
+
+You can use Declarative Services and Configuration Admin in your JavaEE components.
 
 #### Stopping Stopping/Uninstalling a Module
 
-When a WebApp gets undeployed the target container has to do the following
+When a deployment gets undeployed WildFly has to do the following
 
-1. Stop the WebApp Module
-2. Uninstall the WebApp Module from the Runtime
+1. Stop the Gravia Module
+2. Uninstall the Gravia Module from the Runtime
 
-The Tomcat integration provides provides a [ServletContextListener](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/tomcat/ApplicationActivator.html) that does all of the above - add this to your WebApp.
+The Gravia subsystem does this automatically in its Deployment Unit Processors.
 
 #### Defining the Module
 
