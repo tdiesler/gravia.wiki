@@ -45,7 +45,7 @@ Gravia works with already resolved Modules that have a valid ClassLoader. In thi
 
 #### Installing/Starting a Module
 
-Before the Module becomes operational the WildFly has to do the following
+Before the Module becomes operational WildFly has to do the following
 
 1. Create the global [Runtime](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Runtime.html) instance
 2. Install the deployment as a [Module](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Module.html) in the Runtime
