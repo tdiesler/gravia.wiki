@@ -35,6 +35,6 @@ Links
 -----
 
 * [Gravia API](http://tdiesler.github.io/gravia/1.0/apidocs)
-* [[Tomcat Integration]]
-* [[OSGi Integration]]
-* [[WildFly Integration]]
+* [[Tomcat Integration]], [[Modularity|Tomcat Modularity]]  
+* [[OSGi Integration]], [[Modularity|OSGi Modularity]] 
+* [[WildFly Integration]], [[Modularity|WildFly Modularity]] 
