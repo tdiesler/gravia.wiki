@@ -38,5 +38,4 @@ Links
 * [[Tomcat Integration]]
 * [[OSGi Integration]]
 * [[WildFly Integration]]
-* [[Class Loading & Modularity]]
 * [[FAQ|Frequent-Questions]]
