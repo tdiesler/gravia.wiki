@@ -38,4 +38,3 @@ Links
 * [[Tomcat Integration]]
 * [[OSGi Integration]]
 * [[WildFly Integration]]
-* [[FAQ|Frequent-Questions]]
