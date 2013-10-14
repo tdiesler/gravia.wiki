@@ -35,6 +35,6 @@ Links
 -----
 
 * [Gravia API](http://tdiesler.github.io/gravia/1.0/apidocs)
-* [[Tomcat Integration]], [[Modularity|Tomcat Provisioning]]  
-* [[OSGi Integration]], [[Modularity|OSGi Provisioning]] 
-* [[WildFly Integration]], [[Modularity|WildFly Provisioning]] 
+* [[Tomcat Integration]], [[Provisioning|Tomcat Provisioning]]  
+* [[OSGi Integration]], [[Provisioning|OSGi Provisioning]] 
+* [[WildFly Integration]], [[Provisioning|WildFly Provisioning]] 
