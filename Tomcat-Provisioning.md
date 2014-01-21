@@ -61,7 +61,7 @@ Shared resources will be placed in common "lib" folder such that they are visibl
 
 #### Client API Usage 
 
-Client side usage of this API is simple. You can use any [RequirementBuilder](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/resource/RequirementBuilder.html) to build the requirement that you have on the runtime. Then pass that requirement to the [provisioner](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/Provisioner.html), which on successful completion will return a set of [resource handles](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/ResourceHandle.html).
+Client side usage of this API is simple. You can use any [RequirementBuilder](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/resource/RequirementBuilder.html) to build the requirement that you have on the runtime. Then pass that requirement to the [provisioner](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/Provisioner.html), which on successful completion will return a set of [resource handles](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/ResourceHandle.html). These handles can be used to interact with the associated [modules](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/runtime/Module.html) or later to uninstall the resource from the runtime.
 
         ResourceIdentity identity = ResourceIdentity.fromString("camel.core.feature:0.0.0");
         Requirement req = new IdentityRequirementBuilder(identity).getRequirement();
