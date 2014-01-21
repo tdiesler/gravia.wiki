@@ -57,5 +57,13 @@ The "org.apache.camel.core" resource has an attribute which indicates that this 
 
     <attribute name="shared" value="true" />
 
-Shared resources will be placed in common "lib" folder such that they are visible to web applications that get deployed/provisioned later. The Tomcat provisioner guarantees that consistency of the shared classspace (i.e. a single version of any given package)
+Shared resources will be placed in common "lib" folder such that they are visible to web applications that get deployed/provisioned later. The Tomcat provisioner guarantees that consistency of the shared class space (i.e. a single version of any given package)
+
+#### Client API Usage 
+
+Client side usage of this API is simple. You can use any [RequirementBuilder](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/resource/RequirementBuilder.html) to build the requirement that you have on the runtime. Then pass that requirement to the [provisioner](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/Provisioner.html), which on successful completion will return a set of [resource handles](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/provision/ResourceHandle.html).
+
+        ResourceIdentity identity = ResourceIdentity.fromString("camel.core.feature:0.0.0");
+        Requirement req = new IdentityRequirementBuilder(identity).getRequirement();
+        Set<ResourceHandle> result = provisioner.provisionResources(Collections.singleton(req));
  
