@@ -57,7 +57,7 @@ The "org.apache.camel.core" resource has an attribute which indicates that this 
 
     <attribute name="shared" value="true" />
 
-Shared resources will be placed in common "lib" folder such that they are visible to web applications that get deployed/provisioned later. The Tomcat provisioner guarantees that consistency of the shared class space (i.e. a single version of any given package)
+Shared resources will be placed in common "lib" folder such that they are visible to web applications that get deployed/provisioned later. The Tomcat provisioner guarantees consistency of the shared class space (i.e. a single version of any given package)
 
 #### Client API Usage 
 
