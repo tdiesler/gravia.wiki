@@ -33,13 +33,11 @@ A Gravia artefact is meant to be portable across the set of supported target con
 
 Low level [dynamic services](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/runtime/ServiceReference.html), [declarative services](http://felix.apache.org/documentation/subprojects/apache-felix-service-component-runtime.html) that are [configurable](http://felix.apache.org/documentation/subprojects/apache-felix-config-admin.html) and the [http service](http://felix.apache.org/documentation/subprojects/apache-felix-http-service.html) are supported. The recommended programming model is to use [declarative services](http://felix.apache.org/documentation/subprojects/apache-felix-service-component-runtime.html).
 
-Gravia currently still exposes the original APIs for the above services to the client
+Gravia currently still exposes these original APIs for the above services. In future we will likely provide a Gravia equivalent for these too.
 
 * [org.osgi.service.cm](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/cm/package-summary.html)
 * [org.osgi.service.component](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/component/package-summary.html)
 * [org.osgi.service.http](http://www.osgi.org/javadoc/r5/enterprise/org/osgi/service/http/package-summary.html)
-
-In future we will likely decouple from these APIs too and offer a Gravia equivalent.
  
 #### Activating the Module
 
