@@ -46,6 +46,6 @@ The portable way for Gravia module activation is to use a [ModuleActivator](http
 In a manifest this can be defined like this
 
     Bundle-Activator: org.jboss.gravia.runtime.ModuleActivatorBridge
-    Module-Activator: org.acme.webapp.Activator
+    Module-Activator: org.acme.foo.Activator
 
 In the ModuleActivator you can register/lookup services, work with DS defined components, etc.
