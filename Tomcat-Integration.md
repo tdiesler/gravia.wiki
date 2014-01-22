@@ -18,7 +18,7 @@ Gravia works with already resolved Modules that have a valid ClassLoader. In thi
 
 In order for the WebApp to become a runtime module it must be a valid resource. The minimum criteria is that it has a resource identity (for details see [[defining a module|Defining a Module]]). The resource identity can be given as a manifest header like this: 
 
-    Gravia-Identity: org.acme.webapp;version=1.0.0
+    Gravia-Identity: org.acme.foo;version=1.0.0
 
 The module lifecycle can be controlled by a ServletContextListener. When using web.xml you can add the [WebAppContextListener](https://github.com/tdiesler/gravia/blob/master/runtime/api/src/main/java/org/jboss/gravia/runtime/WebAppContextListener.java) like this
 
@@ -37,6 +37,6 @@ The Module headers may contain a module activator entry that defines the fully q
 
 In a manifest this can be defined like this
 
-    Module-Activator: org.acme.webapp.Activator
+    Module-Activator: org.acme.foo.Activator
 
 In the ModuleActivator you can register/lookup services, work with DS defined components, etc.
