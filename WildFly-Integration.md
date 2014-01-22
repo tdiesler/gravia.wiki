@@ -5,12 +5,11 @@ Gravia provides a patch for for WildFly as a Maven artefact
 
 	<dependency>
 		<groupId>org.jboss.gravia</groupId>
-		<artifactId>gravia-container-wildfly</artifactId>
-		<classifier>patch</classifier>
+		<artifactId>gravia-container-wildfly-patch</artifactId>
 		<type>zip</type>
 	</dependency>
   
-It contains the Gravia subsystem and a number of other jars that get copied to the modules directory.
+It contains the Gravia subsystem and a number of config files and jars that get copied to WildFly.
 
 You can start WildFly with the Gravia integration like this
 
@@ -43,31 +42,18 @@ Preparing a Deployment
 
 Gravia works with already resolved Modules that have a valid ClassLoader. In this case with the ClassLoader provided by WildFly.
 
-#### Installing/Starting a Module
+In order for a deployment to become a runtime module it must be a valid resource. The minimum criteria is that it has a resource identity (for details see [[defining a module|Defining a Module]]). The resource identity can be given as a manifest header like this: 
 
-Before the Module becomes operational WildFly has to do the following
+    Gravia-Identity: org.acme.foo;version=1.0.0
 
-1. Create the global [Runtime](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Runtime.html) instance
-2. Install the deployment as a [Module](http://tdiesler.github.io/gravia/1.0/apidocs/org/jboss/gravia/runtime/Module.html) in the Runtime
-3. Start the Module
-
-This is done by intercepting the deployment and doing the necessary work in so called Deployment Unit Processors (DUP). It also means that any (JavaEE) deployment type supported by WildFly can also be a Gravia Module and hence use Gravia services. 
-
-You can use Declarative Services and Configuration Admin in your JavaEE components.
-
-#### Stopping Stopping/Uninstalling a Module
-
-When a deployment gets undeployed WildFly has to do the following
-
-1. Stop the Gravia Module
-2. Uninstall the Gravia Module from the Runtime
-
-The Gravia subsystem does this automatically in its Deployment Unit Processors.
-
-#### Defining the Module
-
-Have a look at [[Defining a Module]]
+The module lifecycle can be controlled by WildFly, no further action is necessary.
 
 #### Activating the Module
 
-Have a look at [[Activating a Module]]
+The Module headers may contain a module activator entry that defines the fully qualified name of a [ModuleActivator](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/runtime/ModuleActivator.html). 
+
+In a manifest this can be defined like this
+
+    Module-Activator: org.acme.foo.Activator
+
+In the ModuleActivator you can register/lookup services, work with DS defined components, etc.
