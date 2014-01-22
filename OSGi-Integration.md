@@ -24,7 +24,7 @@ or, in case you want to reuse the bundle symbolic name and version, like this
 
     Gravia-Enabled: true
 
-A Gravia artefact is meant to be portable across the set of supported target containers. Therefore, not every OSGi bundle is also a Gravia resource. OSGi API is generally not supported - so you would want to replace all usages of OSGi API with the Gravia equivalent. In most cases this will be a matter of changing the import package statement from  `org.osgi.framework` to `org.jboss.gravia`. OSGi functionality that breaks portability because it is currently not supported in other target containers includes
+A Gravia artefact is meant to be portable across the set of supported target containers. Therefore, not every OSGi bundle is also a Gravia resource. OSGi API is generally not supported. To make a portable resource from a bundle, you would want to replace all usages of OSGi API with the Gravia equivalent. In most cases this will be a matter of changing the import package statement from  `org.osgi.framework` to `org.jboss.gravia`. OSGi functionality that breaks portability because it is currently not supported in other target containers includes
 
 * Embedded jars
 * Fragments
