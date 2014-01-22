@@ -11,7 +11,7 @@
 
 #### Tomcat Provisioner 
 
-Like with any other target container, Tomcat provides a [[Provisioner Service]] that allows a client to use a container agnostic API together with a set of portable meta data and artefacts. Provisioning works from the content of the associate [Repository](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/repository/Repository.html). It also possible to deploy any other WebApp to Tomcat by-passing the provisioning system - in this case we are talking about deployment which is not aware of the current runtime state of the container. Provisioning is aware of that runtime state and hence can guarantee to only provision the needed delta and guarantee transitions from one consistent runtime state to the next.
+Like with any other target container, Gravia provides a Tomcat [[Provisioner Service]] that allows a client to use a container agnostic API together with a set of portable meta data and artefacts. Provisioning works from the content of the associate [Repository](http://tdiesler.github.io/gravia/1.1/apidocs/org/jboss/gravia/repository/Repository.html). It also possible to deploy any other WebApp to Tomcat by-passing the provisioning system - in this case we are talking about deployment which is not aware of the current runtime state of the container. Provisioning is aware of that runtime state and hence can guarantee to only provision the needed delta and guarantee transitions from one consistent runtime state to the next.
 
 #### Repository Resource Definitions
 
