@@ -1,7 +1,7 @@
 Preparing Tomcat
 ----------------
 
-Gravia provides a patch for for Tomcat as a Maven artefact
+Gravia provides a patch for Tomcat as a Maven artefact
 
 	<dependency>
 		<groupId>org.jboss.gravia</groupId>
