@@ -16,7 +16,7 @@ Preparing a Bundle
 
 Gravia works with already resolved Bundles that have a valid ClassLoader. In this case with the ClassLoader provided by the Framework.
 
-In order for a bundle to become a runtime module it must be a valid resource. The minimum criteria is that it has a resource identity (for details see [[defining a module|Defining a Module]]). The resource identity can be given as a manifest header like this: 
+A Gravia runtime module it must be associated with a valid resource. The minimum criteria is that it has a resource identity (for details see [[defining a module|Defining a Module]]). The resource identity can be given as a manifest header like this: 
 
     Gravia-Identity: org.acme.foo;version=1.0.0
 
@@ -24,7 +24,9 @@ or, in case you want to reuse the bundle symbolic name and version, like this
 
     Gravia-Enabled: true
 
-A Gravia artefact is meant to be portable across the set of supported target containers. Therefore, not every OSGi bundle is also a Gravia resource. OSGi API is generally not supported. To make a portable resource from a bundle, you would want to replace all usages of OSGi API with the Gravia equivalent. In most cases this will be a matter of changing the import package statement from  `org.osgi.framework` to `org.jboss.gravia`. OSGi functionality that breaks portability because it is not supported in other target containers includes
+In case a resource identity is not given, which would be the case for a 3rd party OSGi Bundle for which you do not control the source code, the resource identity will be derived from the bundle symbolic name and version. Every OSGi Bundle is therefore also visible through the Gravia Module API. You can work with the Gravia services API to access OSGi services and vice versa. However, OSGi API is generally not supported because it is not portable. The Gravia API works in all supported target containers. The OSGi API only works in the OSGi container. 
+
+To make a portable Gravia artefact from a Bundle, you would want to replace all usages of OSGi API with the Gravia equivalent. In most cases this will be a matter of changing the import package statement from  `org.osgi.framework` to `org.jboss.gravia`. OSGi functionality that breaks portability because it is not supported in other target containers includes
 
 * Embedded jars
 * Fragments
