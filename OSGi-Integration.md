@@ -24,7 +24,7 @@ or, in case you want to reuse the bundle symbolic name and version, like this
 
     Gravia-Enabled: true
 
-In case a resource identity is not given, which would be the case for a 3rd party OSGi Bundle for which you do not control the source code, the resource identity will be derived from the bundle symbolic name and version. Every OSGi Bundle is therefore also visible through the Gravia Module API. You can work with the Gravia services API to access OSGi services and vice versa. However, OSGi API is generally not supported because it is not portable. The Gravia API works in all supported target containers. The OSGi API only works in the OSGi container. 
+In case a resource identity is not given, which would be the case for a 3rd party OSGi Bundle for which you do not control the source code, the resource identity will be derived from the bundle symbolic name and version. Every OSGi Bundle is also visible through the Gravia Module API. You can work with the Gravia services API to access OSGi services and vice versa. However, because of their unportable nature, OSGi APIs are generally not supported. The Gravia APIs work in all supported target containers. The OSGi APIs only work in the OSGi container. 
 
 To make a portable Gravia artefact from a Bundle, you would want to replace all usages of OSGi API with the Gravia equivalent. In most cases this will be a matter of changing the import package statement from  `org.osgi.framework` to `org.jboss.gravia`. OSGi functionality that breaks portability because it is not supported in other target containers includes
 
