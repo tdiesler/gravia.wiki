@@ -13,7 +13,7 @@ Goals
 -----
 
 * Provide a Dynamic Services API as the basis of component integration
-* Provide [Declarative Services](http://felix.apache.org/documentation/subprojects/apache-felix-service-component-runtime.html) and [Configuration Admin](http://felix.apache.org/documentation/subprojects/apache-felix-config-admin.html) functionality
+* Provide [Declarative Services](http://felix.apache.org/documentation/subprojects/apache-felix-service-component-runtime.html), [Configuration Admin](http://felix.apache.org/documentation/subprojects/apache-felix-config-admin.html) and [HttpService](http://felix.apache.org/documentation/subprojects/apache-felix-http-service.html) functionality
 * Provide a modularity layer that works with the modularity concepts provided by the target container
 * Provide an abstraction for Resources with associated Capabilities and Requirements
 * Provide an Resolver that can find a consistent solution given a set of Capabilities and Requirements
