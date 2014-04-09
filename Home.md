@@ -26,8 +26,8 @@ Runtime Design
 
 The Gravia Runtime comes in two flavours
 
-* [Embedded Runtime](./wiki/Runtime-Design#embedded-runtime)
-* [OSGi Runtime](./wiki/Runtime-Design#osgi-runtime)
+* [Embedded Runtime](../wiki/Runtime-Design#embedded-runtime)
+* [OSGi Runtime](../wiki/Runtime-Design#osgi-runtime)
 
 The Embedded Runtime is used with target containers that do not natively support OSGi (e.g. Tomcat, Wildfly). The OSGi Runtime is used on OSGi containers (e.g. Karaf)
 
