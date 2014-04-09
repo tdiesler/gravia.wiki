@@ -5,7 +5,7 @@ Supported Target Containers
 
 Initially, the set of supported target containers include
 
-* [Karaf](http://karaf.apache.org/)
+* [Apache Karaf](http://karaf.apache.org/)
 * [Apache Tomcat](http://tomcat.apache.org/)
 * [JBoss WildFly](http://www.wildfly.org/)
 
