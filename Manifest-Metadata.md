@@ -30,7 +30,7 @@ If this header is not present, and module is deemed to be Gravia aware, the Grav
 
 The value of this header is set to a fully qualified class name of a concrete class found inside the deployment unit's direct classpath.  This class must implement the [org.jboss.gravia.runtime.ModuleActivator](http://tdiesler.github.io/gravia/1.1/apidocs/index.html?org/jboss/gravia/runtime/ModuleActivator.html) interface.  See JavaDoc for more information.
 
-This interface is exposed in the Maven artefact `org.jboss.gravia:gravia-runtime`, ensure to include this dependency in your project with the scope=provded since it is expected for the Gravia runtime to already provide this dependency during deployment:
+This interface is exposed in the Maven artefact `org.jboss.gravia:gravia-runtime-api`, ensure to include this dependency in your project with the scope set to `provded` since it is expected for the Gravia runtime to already provide this dependency during deployment:
 
 ```
 <dependency>
