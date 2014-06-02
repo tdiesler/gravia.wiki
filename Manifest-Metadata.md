@@ -6,7 +6,7 @@ It is also possible for runtime implementations to make any arbitrary JAR availa
 
 ### `Gravia-Enabled:`
 
-The value is expected to be the boolean value "true".  This allows the module to indicate it is Gravia aware without needing to provide a Gravia-Identity header.
+The value is expected to be the boolean value `true`.  This allows the module to indicate it is Gravia aware without needing to provide a Gravia-Identity header.
 
 This header is considered to be deprecated.  [FIXME explain why, and how things changed over time in respect of it]
 
