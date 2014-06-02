@@ -12,7 +12,7 @@ This header is considered to be deprecated.  [FIXME explain why, and how things 
 
 ### `Gravia-Identity:`
 
-The value is expected to be an arbitrary string, it is recommended that it be based on java namespace naming conventions.  The version information is recommended to be provided by optional.
+The value is expected to be an arbitrary string, it is recommended that it be based on java namespace naming conventions.  The version information is recommended to be provided but not mandatory.
 
 Example value `Gravia-Identity: com.domain.myproject;version=1.0.0`
 
@@ -45,4 +45,4 @@ Check the latest SNAPSHOT version here: [http://snapshots.jboss.org/maven2/org/j
 
 Check the latest RELEASE version here [http://repository.jboss.org/org/jboss/gravia/gravia-runtime-api/](http://repository.jboss.org/org/jboss/gravia/gravia-runtime-api/)  _A release does not exist at this time Jun 2014_
 
-The project is not available in Maven Central as this time (Jun 2014).
+The project is not available in Maven Central at this time (Jun 2014).
