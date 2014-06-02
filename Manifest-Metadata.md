@@ -2,7 +2,7 @@ This document seeks to explain and document all Gravia specific META-INF/MANIFES
 
 At least one of the headers _Gravia-Enabled_ or _Gravia-Identity_ must exist in the MANIFEST.MF for the Gravia subsystem to interpret the deployment as being Gravia aware.
 
-It is also possible for runtime implementations to make any arbitrary JAR Gravia aware by building the relevant metadata from other information, the code (classes) inside the JAR itself does not have to directly interact with any Gravia API to participate as a module that other client modules can consume.
+It is also possible for runtime implementations to make any arbitrary JAR available to other modules by building the relevant metadata from other information, the code (classes) inside the JAR itself does not have to directly interact with any Gravia API to participate as a module that other client modules can consume.
 
 ### `Gravia-Enabled:`
 
