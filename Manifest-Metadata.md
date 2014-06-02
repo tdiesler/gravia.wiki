@@ -1,5 +1,3 @@
-# Manifest Metadata
-
 This document seeks to explain and document all Gravia specific MANIFEST.MF metadata and the usage and meaning.
 
 At least one of the header _Gravia-Enabled_ or _Gravia-Identity_ must exist in the MANIFEST.MF for the Gravia subsystem to interpret the deployment as being Gravia aware.
