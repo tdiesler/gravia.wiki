@@ -6,7 +6,7 @@ This tried to include the respective compatibility with container runtimes, OSGi
 
 Design Goals: Initial support for OSGi awareness, targeting the support platforms below.
 
-Java 5+ (unknown if tested or working above JRE7)  
+Java 5+ (unknown if tested or working above JRE7, no known issues with JRE8 reported)  
 Tomcat 7.x & 8.x  
 WildFly 8.x  
 OSGi R5 
