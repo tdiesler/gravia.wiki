@@ -12,18 +12,31 @@ Design Goals: Initial support for OSGi awareness, targeting the support platform
 * WildFly 8.x  
 * OSGi R5 
 
+This version never made it out of beta as 1.1.0Beta4 and is not considered production ready.
+
 ### `1.1.x`
 
-Same as 1.0.x.
+Same as 1.0.x.  But now the code base is production ready.
 
-The reason for the minor version update was ???
+### `1.1.x`
 
-### `1.2.x`
-
-Design Goals: Tested support on Java 8 ???, WF 9.x ???
+Same as 1.1.x.
 
 * WildFly 9.x and above (older WF versions not supported due to WF internal API changes)
 
+### `1.2.x`
+
+Design Goals: Tested support on Java 8 ???
+
+* WildFly 9.x and above (older WF versions not supported due to WF internal API changes)
+* No support for Tomcat.  Support for Tomcat has been removed.
+
 ### `1.3.x`
 
-Design Goals: Tested support on Java 9 ???, WF 10.x ???, OSGi R6??
+Design Goals: Tested support on Java 9 ???, OSGi R6??
+
+* No support for Tomcat.  Support for Tomcat has been removed (since 1.2.x).
+
+Notes:  
+  gravia-provision gravia-resolver gravia-repository removed.
+  HttpService bridge removed.
