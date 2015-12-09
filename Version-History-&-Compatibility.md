@@ -7,7 +7,8 @@ This tried to include the respective compatibility with container runtimes, OSGi
 Design Goals: Initial support for OSGi awareness, targeting the support platforms below.
 
 Java 5+ (unknown if tested or working above JRE7, no known issues with JRE8 reported)  
-Tomcat 7.x & 8.x  
+Apache Karaf x.x ???
+Apache Tomcat 7.x & 8.x  
 WildFly 8.x  
 OSGi R5 
 
@@ -15,10 +16,14 @@ OSGi R5
 
 Same as 1.0.x.
 
+The reason for the minor version update was ???
+
 ### `1.2.x`
 
-Design Goals: To support Java 8, WF 9.x
+Design Goals: Tested support on Java 8 ???, WF 9.x ???
+
+WildFly 9.x and above (older WF versions not supported due to WF internal API changes)
 
 ### `1.3.x`
 
-Design Goals: To support Java 9, WF 10.x, OSGi R6??
+Design Goals: Tested support on Java 9 ???, WF 10.x ???, OSGi R6??
