@@ -29,14 +29,14 @@ Same as 1.1.x.
 Design Goals: Tested support on Java 8 ???
 
 * WildFly 9.x and above (older WF versions not supported due to WF internal API changes)
-* No support for Tomcat.  Support for Tomcat has been removed (since 1.2.x)
+* No support for Tomcat.  *(removed since 1.2.x)*
 
 ### `1.3.x`
 
 Design Goals: Tested support on Java 9 ???, OSGi R6??
 
-* No support for Tomcat.  Support for Tomcat has been removed (since 1.2.x).
+* No support for Tomcat.  *(removed since 1.2.x)*
 
 Notes:  
-  gravia-provision gravia-resolver gravia-repository removed.  
-  HttpService bridge removed.  
+ * gravia-provision gravia-resolver gravia-repository removed.  
+ * HttpService bridge removed.  
