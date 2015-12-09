@@ -12,7 +12,7 @@ Design Goals: Initial support for OSGi awareness, targeting the support platform
 * WildFly 8.x  
 * OSGi R5 (minimum 5.0.0)
 
-This version never made it out of beta as 1.1.0Beta4 and is not considered production ready.
+This version series never made it out of beta as 1.0.0Beta3 was not considered production ready.
 
 ### `1.1.x (upto 1.1.3)`
 
