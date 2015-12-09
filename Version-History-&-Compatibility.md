@@ -14,11 +14,11 @@ Design Goals: Initial support for OSGi awareness, targeting the support platform
 
 This version never made it out of beta as 1.1.0Beta4 and is not considered production ready.
 
-### `1.1.x`
+### `1.1.x (upto 1.1.3)`
 
 Same as 1.0.x.  But now the code base is production ready.
 
-### `1.1.4 and newer 1.1.x`
+### `1.1.4 (and newer 1.1.x)`
 
 Same as 1.1.x.
 
