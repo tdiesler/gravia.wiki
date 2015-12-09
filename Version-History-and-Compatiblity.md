@@ -6,10 +6,10 @@ This tried to include the respective compatibility with container runtimes, OSGi
 
 Initial original support for OSGi awareness.
 
-Java 5+ (unknown if tested or working above JRE7)
-Tomcat 7.x & 8.x
-Wildfly 8.x
-OSGi 5.x
+Java 5+ (unknown if tested or working above JRE7)  
+Tomcat 7.x & 8.x  
+Wildfly 8.x  
+OSGi 5.x  
 
 ### `1.1.x`
 
